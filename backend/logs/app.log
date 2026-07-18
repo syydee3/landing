@@ -1,0 +1,14 @@
+2026-07-18 02:00:13,685 - land - INFO - Health check
+2026-07-18 03:39:35,785 - land - ERROR - Gemini API Error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-18 03:39:38,771 - land - INFO - The email sent to the owner and the user fromkul@yandex.ru
+2026-07-18 03:39:38,771 - land - INFO - Success with appeal from fromkul@yandex.ru
+2026-07-18 03:42:37,492 - land - ERROR - Gemini API Error: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-18 03:42:41,254 - land - INFO - The email sent to the owner and the user fromkul@yandex.ru
+2026-07-18 03:42:41,254 - land - INFO - Success with appeal from fromkul@yandex.ru
+2026-07-18 03:46:03,374 - land - ERROR - Gemini API Error: 400 User location is not supported for the API use.
+2026-07-18 03:46:06,147 - land - INFO - The email sent to the owner and the user fromkul@yandex.ru
+2026-07-18 03:46:06,148 - land - INFO - Success with appeal from fromkul@yandex.ru
+2026-07-18 04:03:37,525 - land - ERROR - Gemini API Error: Timeout of 600.0s exceeded, last exception: 503 errors resolving proxy-us-1.public-proxy.com:8080: [field:hostname lookup error:Address lookup failed for proxy-us-1.public-proxy.com:8080 os_error: UNAVAILABLE:getaddrinfo: WSA Error (This is usually a temporary error during hostname resolution and means that the local server did not receive a response from an authoritative server.
+ -- 11002)]
+2026-07-18 04:03:52,417 - land - INFO - The email sent to the owner and the user fromkul@yandex.ru
+2026-07-18 04:03:52,417 - land - INFO - Success with appeal from fromkul@yandex.ru
